@@ -226,7 +226,6 @@ VITE_SOCKET_URL=http://localhost:5000
 - `GET /api/reports/:id` - Get specific report
 - `PUT /api/reports/:id` - Update report
 - `POST /api/reports/:id/download` - Download report
-- `POST /api/reports/:id/print` - Generate printable PDF
 
 ### User Management (Admin only)
 - `GET /api/users` - Get all users
@@ -417,5 +416,6 @@ For support and questions:
 
 ---
 
-**Built with ❤️ for healthcare professionals**#   l a b - r e p o r t  
+**Built with ❤️ for healthcare professionals**#   l a b - r e p o r t 
+ 
  
